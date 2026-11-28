@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these splits, please cite it as below."
+title: "arabic-wsd-salma: code, splits and predictions for supervised Arabic word sense disambiguation on SALMA"
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/Alaeddine2018/arabic-wsd-salma"
+authors:
+  - family-names: Bourzig
+    given-names: Soufiyane
+    affiliation: "LTALA, University of Tlemcen, Algeria"
+  - family-names: Alaeddine
+    given-names: Abderrahim Mohammed
+    affiliation: "LTALA, University of Tlemcen, Algeria"
+  - family-names: Benabdallah
+    given-names: Ali
+    affiliation: "LTALA, University of Tlemcen; Higher School of Management of Tlemcen, Algeria"

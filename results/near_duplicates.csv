@@ -1,0 +1,6 @@
+seed,test_sentences,near_duplicates,max_jaccard,test_instances_in_near,acc_MFS_all,acc_MFS_without_near,acc_Lin-camelbert_all,acc_Lin-camelbert_without_near,acc_Lin-camelbert-cand_all,acc_Lin-camelbert-cand_without_near,acc_TSV-camelbert-cand_all,acc_TSV-camelbert-cand_without_near
+42,85,1,0.9074,25,74.8141,74.5482,88.5969,88.5040,92.5136,92.4699,92.7615,92.6707
+43,46,0,0.1270,0,74.6976,74.6976,88.1471,88.1471,93.1785,93.1785,91.8723,91.8723
+44,53,0,0.4270,0,74.6904,74.6904,88.9549,88.9549,92.7687,92.7687,93.2640,93.2640
+45,65,1,0.9074,25,76.1128,75.8638,88.1800,88.0821,92.8783,92.8393,93.6202,93.5403
+46,68,1,0.9074,25,72.9197,72.6321,87.3954,87.2881,92.6637,92.6221,90.8419,90.7777

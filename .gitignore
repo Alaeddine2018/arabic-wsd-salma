@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.pyc
+*.pkl
+smoke_*
+.ipynb_checkpoints/

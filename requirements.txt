@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+torch>=2.0
+transformers>=4.30
+# optional
+# camel-tools          lemma back-off
+# elmoformanylangs     ELMo (install with --no-deps)

@@ -1,0 +1,13 @@
+{
+  "title": "arabic-wsd-salma: code, splits and predictions for supervised Arabic word sense disambiguation on SALMA",
+  "upload_type": "software",
+  "description": "Code, sentence-grouped data splits, sense vocabularies, learning curves and test predictions for the study 'Encoder Adaptation, Classification Heads and Lexical Information in Supervised Arabic Word Sense Disambiguation'. The SALMA corpus itself is not included; it is available from https://sina.birzeit.edu/salma/.",
+  "creators": [
+    {"name": "Bourzig, Soufiyane", "affiliation": "LTALA, University of Tlemcen, Algeria"},
+    {"name": "Alaeddine, Abderrahim Mohammed", "affiliation": "LTALA, University of Tlemcen, Algeria"},
+    {"name": "Benabdallah, Ali", "affiliation": "LTALA, University of Tlemcen; Higher School of Management of Tlemcen, Algeria"}
+  ],
+  "keywords": ["word sense disambiguation", "Arabic NLP", "SALMA", "CAMeLBERT"],
+  "license": "MIT",
+  "access_right": "open"
+}
