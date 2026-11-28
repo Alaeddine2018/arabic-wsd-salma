@@ -1,5 +1,7 @@
 # Arabic WSD on SALMA: encoders, heads and lexical information
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24632048.svg)](https://doi.org/10.5281/zenodo.24632048)
+
 Code, data splits and predictions for the paper
 
 > S. Bourzig, A. M. Alaeddine, A. Benabdallah. *Encoder Adaptation, Classification Heads and Lexical

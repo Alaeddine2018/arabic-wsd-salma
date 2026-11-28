@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these splits, please cite it as below."
 title: "arabic-wsd-salma: code, splits and predictions for supervised Arabic word sense disambiguation on SALMA"
 version: 1.0.0
+doi: 10.5281/zenodo.24632048
 date-released: 2026-11-28
 license: MIT
 repository-code: "https://github.com/Alaeddine2018/arabic-wsd-salma"
