@@ -4,9 +4,9 @@
 
 Code, data splits and predictions for the paper
 
-> S. Bourzig, A. M. Alaeddine, A. Benabdallah. *Encoder Adaptation, Classification Heads and Lexical
-> Information in Supervised Arabic Word Sense Disambiguation*. Submitted to the International Journal of
-> Intelligent Engineering and Systems.
+> S. Bourzig, A. M. Alaeddine, A. Benabdallah. *Deep Learning Methods for Arabic Word Sense Disambiguation:
+> Encoder Adaptation, Classification Heads and Lexical Baselines on SALMA*. Submitted to the International
+> Journal of Intelligent Engineering and Systems.
 
 We train sense classifiers on the [SALMA](https://sina.birzeit.edu/salma/) corpus and look at what actually
 drives their accuracy: the representation (GloVe, ELMo, CAMeLBERT), whether CAMeLBERT is frozen or
